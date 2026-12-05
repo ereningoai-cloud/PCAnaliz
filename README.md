@@ -3,7 +3,7 @@
 Windows için ücretsiz bilgisayar analiz programı. **Şu an beta aşamasında.**
 
 ## Neler yapar?
-- **Bilgisayarım:** İşlemci, ekran kartı, RAM, anakart, diskler ve sıcaklıklar.
+- **Bilgisayarım:** İşlemci, ekran kartı, RAM, anakart ve diskler. İşlemcinin her çekirdeğinin ve ekran kartının anlık kullanımını, sıcaklıkları ve disk sağlığını (SSD'nin kalan ömrü, yazılan veri) canlı gösterir.
 - **Normal mi?** Yaklaşık 30 saniyelik bir test yapar. Bilgisayarının beklenen performansı verip vermediğine bakar. Sorun bulursa ne yapacağını söyler: XMP kapalı mı, RAM tek kanalda mı çalışıyor, ısınma var mı gibi.
 - **Oyunlar:** 80'den fazla oyun için "bende çalışır mı?" sorusunu yanıtlar. Tahmini FPS'i, önerilen grafik ayarını ve en etkili yükseltmeyi gösterir. Birçok oyunda tahmin bağımsız test ölçümlerine dayanır.
 - **Sistem kur:** İşlemci ve ekran kartı seçersin, oyunlardaki FPS'i ve darboğazı gösterir.
